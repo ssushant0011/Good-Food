@@ -7,7 +7,7 @@ gspread-dataframe==4.0.0
 numpy==2.1.2
 oauthlib==3.2.2
 pandas==2.2.3
-pyasn1==0.6.1
+pyasn1==0.6.2
 pyasn1_modules==0.4.1
 pytz==2024.2
 requests-oauthlib==2.0.0
